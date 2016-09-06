@@ -1,9 +1,11 @@
 # Compiling for Windows
 
-Requirements:
+### Requirements
 
 * Windows Installer XML Toolset 3.5<br/>http://wixtoolset.org/releases/v3.5/stable
 * MinGW<br/>http://mingw.org/<br/>(`C:\MinGW\bin` will likely need to be added to the system environment PATH variable)
+
+### Instructons
 
 1. Enter the Windows Command Prompt.
 2. Navigate to the BOSSA repo.
