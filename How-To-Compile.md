@@ -3,7 +3,7 @@
 Requirements:
 
 * Windows Installer XML Toolset 3.5 http://wixtoolset.org/releases/v3.5/stable
-* MinGW http://mingw.org/
+* MinGW http://mingw.org/ (`C:\MinGW\bin` will likely need to be added to the system environment PATH variable)
 
 # Compiling for Linux (Ubuntu)
 
