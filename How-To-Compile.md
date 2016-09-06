@@ -2,8 +2,14 @@
 
 Requirements:
 
-* Windows Installer XML Toolset 3.5 http://wixtoolset.org/releases/v3.5/stable
-* MinGW http://mingw.org/ (`C:\MinGW\bin` will likely need to be added to the system environment PATH variable)
+* Windows Installer XML Toolset 3.5<br/>http://wixtoolset.org/releases/v3.5/stable
+* MinGW<br/>http://mingw.org/<br/>(`C:\MinGW\bin` will likely need to be added to the system environment PATH variable)
+
+1. Enter the Windows Command Prompt.
+2. Navigate to the BOSSA repo.
+3. Run the following command: `make OS=MINGW32 bin/bossac.exe`
+
+The command-line executable in `bin/bossac` is the tool we are using.
 
 # Compiling for Linux (Ubuntu)
 
