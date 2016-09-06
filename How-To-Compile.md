@@ -22,7 +22,7 @@ The command-line executable in `bin/bossac` is the tool we are using.
 
 ### Requirements
 
-* Xcode (https://developer.apple.com/xcode/) is required for dev tools like 'g++'
+* Xcode (https://developer.apple.com/xcode/) is required for dev tools like `g++`
 
 ### Instructions
 
