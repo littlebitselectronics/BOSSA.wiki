@@ -1,5 +1,5 @@
 # General
-Make sure about cloning the repo that you are on the `arduino` branch.
+Make sure after cloning the repo that you are on the `arduino` branch.
 
 `git checkout arduino`
 
