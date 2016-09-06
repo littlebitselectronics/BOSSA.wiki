@@ -15,11 +15,15 @@ The command-line executable in `bin/bossac` is the tool we are using.
 
 # Compiling for Linux (Ubuntu)
 
+### Requirements
+
 The following packages need to be installed:
 
 `sudo apt-get install build-essential`
 
 `sudo apt-get install libreadline-dev wx3.0-headers libwxgtk3.0-0v5 libwxgtk3.0-dev`
+
+### Instructions
 
 Then, simply run: `make`
 
