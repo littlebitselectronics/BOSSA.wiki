@@ -1,3 +1,8 @@
+# General
+Make sure about cloning the repo that you are on the `arduino` branch.
+
+`git checkout arduino`
+
 # Compiling for Windows
 
 ### Requirements
@@ -5,11 +10,25 @@
 * Windows Installer XML Toolset 3.5<br/>http://wixtoolset.org/releases/v3.5/stable
 * MinGW<br/>http://mingw.org/<br/>(`C:\MinGW\bin` will likely need to be added to the system environment PATH variable)
 
-### Instructons
+### Instructions
 
 1. Enter the Windows Command Prompt.
 2. Navigate to the BOSSA repo.
 3. Run the following command: `make OS=MINGW32 bin/bossac.exe`
+
+The command-line executable in `bin/bossac` is the tool we are using.
+
+# Compiling for Mac OS
+
+### Requirements
+
+* Xcode (https://developer.apple.com/xcode/) is required for dev tools like 'g++'
+
+### Instructions
+
+1. Open a terminal.
+2. Navigate to the BOSSA repo.
+3. Run the following command: `make OS=Darwin bin/bossac`
 
 The command-line executable in `bin/bossac` is the tool we are using.
 
