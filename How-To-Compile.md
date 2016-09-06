@@ -25,6 +25,6 @@ The following packages need to be installed:
 
 ### Instructions
 
-Then, simply run: `make`
+`make bin/bossac`
 
 The command-line executable in `bin/bossac` is the tool we are using.
