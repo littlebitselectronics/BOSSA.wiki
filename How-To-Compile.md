@@ -12,7 +12,7 @@ Make sure after cloning the repo that you are on the `arduino` branch.
 
 ### Instructions
 
-1. Enter the Windows Command Prompt.
+1. Enter the Windows Command Prompt or Git Bash.
 2. Navigate to the BOSSA repo.
 3. Run the following command: `make OS=MINGW32 bin/bossac.exe`
 
