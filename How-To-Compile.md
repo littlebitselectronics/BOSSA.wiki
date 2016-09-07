@@ -1,5 +1,5 @@
 # General
-Make sure after cloning the repo that you are on the `arduino` branch.
+Make sure after cloning the repo that you are on the `littlebits` branch.
 
 `git checkout littlebits`
 
