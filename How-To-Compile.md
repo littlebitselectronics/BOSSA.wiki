@@ -1,7 +1,7 @@
 # General
 Make sure after cloning the repo that you are on the `arduino` branch.
 
-`git checkout arduino`
+`git checkout littlebits`
 
 # Compiling for Windows
 
